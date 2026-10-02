@@ -254,7 +254,7 @@ const translations = {
     service_bang_cut_desc: 'Schnelle Korrektur für den Pony',
     service_full_color: 'Komplett-Coloration',
     service_full_color_desc: 'Komplette Färbung mit Premium-Produkten',
-    service_highlights: 'Strähnchen',
+    service_highlights: 'Strähnen',
     service_highlights_desc: 'Highlights für mehr Dimension und Lebendigkeit',
     service_balayage: 'Balayage',
     service_balayage_desc: 'Natürlicher Farbverlauf mit handgemalter Technik',
