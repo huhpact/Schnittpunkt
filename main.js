@@ -1018,7 +1018,7 @@ function initMobileNav() {
   });
 
   window.addEventListener('resize', () => {
-    if (window.innerWidth > 992) {
+    if (window.innerWidth > 1024) {
       closeNav();
     }
   });
